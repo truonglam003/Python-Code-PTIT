@@ -1,0 +1,6 @@
+n = int(input())
+a = list(map(float, input().split()))
+min_a, max_a = min(a), max(a)
+while min_a in a: a.remove(min_a)
+while max_a in a: a.remove(max_a)
+print('%.2f' % (sum(a) / len(a)))

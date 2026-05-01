@@ -1,0 +1,11 @@
+f1 = open('DATA1.in', 'r')
+f2 = open('DATA2.in', 'r')
+d1, d2, s1, s2 = [], [], "", ""
+s1 = f1.read().lower()
+s2 = f2.read().lower()
+d1, d2 = set(s1.split()), set(s2.split())
+ans1 = list(sorted(d1 - d2))
+ans2 = list(sorted(d2 - d1))
+for x in ans1: print(x, end = ' ')
+print()
+for x in ans2: print(x, end = ' ')
